@@ -13,14 +13,18 @@ Writes a blank line to the console.
 Writes the output to the console in a new line, compatible with variables.
 ### Pog \<Output>
 Writes the output to the console without creating a new line, compatible with variables.
-### PauseChamp
+### PogChap
 Waits for the user to press Enter before continuing to the rest of the code.
+### PauseChamp \<Milliseconds>
+Sleeps for the specified amount of time.
 ### PogU \<Name> <string, int, float>
 Declares a variable of the specified type with the specified name.
 ### PogU \<Name> <string, int, float> \<Value>
 Declares a variable of the specified type with the specified name with the specified value.
 ### WeirdChamp \<Name> <string, int, float>
 Declares a variable of the specified type with the specified name with the value provided from the user's input.
+### BrainChamp \<Math expression>
+Parses and outputs a math expression, compatible with variables.
 ## Miscellaneous Commands
 ### Kappa
 Precedes a comment, ignored by PogCode.
