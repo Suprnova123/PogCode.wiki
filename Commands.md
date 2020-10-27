@@ -16,7 +16,7 @@ Writes the output to the console without creating a new line, compatible with va
 ### PogChap
 Waits for the user to press Enter before continuing to the rest of the code.
 ### PauseChamp \<Milliseconds>
-Sleeps for the specified amount of time.
+Sleeps for the specified amount of time, compatible with variables.
 ### PogU \<Name> <string, int, float>
 Declares a variable of the specified type with the specified name.
 ### PogU \<Name> <string, int, float> \<Value>
